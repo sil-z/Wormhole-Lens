@@ -1,0 +1,46 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/wormhole2_lens.gd" id="1_lens"]
+[ext_resource type="Script" path="res://scripts/wormhole_ground_demo.gd" id="2_demo"]
+[ext_resource type="Script" path="res://scripts/planet_body.gd" id="3_planet"]
+
+[node name="WormholeGroundTest" type="Node3D"]
+script = ExtResource("2_demo")
+
+[node name="Camera" type="Camera3D" parent="."]
+near = 1.0
+far = 4000000.0
+fov = 75.0
+current = true
+
+[node name="PlanetA" type="Node3D" parent="."]
+script = ExtResource("3_planet")
+radius = 40000.0
+surface_color = Color(0.16, 0.4, 0.7, 1)
+grid_color = Color(0.08, 0.21, 0.43, 1)
+grid_latitude_degrees = 12.0
+grid_longitude_degrees = 12.0
+grid_contrast = 0.55
+
+[node name="PlanetB" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 150000, 0, -40000)
+script = ExtResource("3_planet")
+radius = 34000.0
+surface_color = Color(0.62, 0.31, 0.16, 1)
+grid_color = Color(0.4, 0.17, 0.08, 1)
+grid_latitude_degrees = 10.0
+grid_longitude_degrees = 16.0
+grid_contrast = 0.6
+
+[node name="Lens" type="Node3D" parent="Camera"]
+script = ExtResource("1_lens")
+mouth_radius = 1000.0
+lens_range = 5.0
+steps = 2048
+auto_trace = false
+trace_size = Vector2i(1920, 1080)
+sun_direction = Vector3(0.35, 0.85, 0.4)
+sun_color = Color(1, 0.96, 0.88, 1)
+sun_intensity = 3.0
+sun_angular_degrees = 2.0
+ambient_light = 0.18

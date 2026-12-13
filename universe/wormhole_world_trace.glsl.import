@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://clqr5p51kw2e3"
+path="res://.godot/imported/wormhole_world_trace.glsl-a14de583f63a5a23f950e60a66260627.res"
+
+[deps]
+
+source_file="res://universe/wormhole_world_trace.glsl"
+dest_files=["res://.godot/imported/wormhole_world_trace.glsl-a14de583f63a5a23f950e60a66260627.res"]
+
+[params]
+
