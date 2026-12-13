@@ -2,6 +2,8 @@
 
 A Godot 4 component that renders an existing 3D scene through the two-mouth Ellis wormhole metric. Every pixel is traced along a geodesic of the metric and intersected with the scene, so ground, props and sky are lensed without per-material shader work.
 
+![alt text](image.png)
+
 ## Files
 
 | File | Role |
